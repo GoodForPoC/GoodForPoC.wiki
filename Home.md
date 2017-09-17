@@ -1,1 +1,1 @@
-Welcome to the website wiki!
+Welcome to the website wiki! Feel free to add and edit documentation as the project grows.
