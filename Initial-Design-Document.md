@@ -7,24 +7,26 @@ Sinatra so we don’t use a lumpy framework like Rails. That plus something like
 Ember would make this a very interesting project.
 
 ## Data
+
 There’s a few models we’d like to capture:
-   • Sector
-      ◦ name
-      ◦ description
-   • Company
-      ◦ insuranceOfHappiness
-      ◦ nextSteps
-      ◦ hiringProcess
-      ◦ howToApply
-      ◦ location
-      ◦ website
-      ◦ description
-      ◦ title
-      ◦ icon
-   • Attribute
-      ◦ type (benefit, perk)
-   • Size
-      ◦ type (tiny, middle, large)
+
+* Sector
+  * name
+  * description
+* Company
+  * insuranceOfHappiness
+  * nextSteps
+  * hiringProcess
+  * howToApply
+  * location
+  * website
+  * description
+  * title
+  * icon
+* Attribute
+  * type (benefit, perk)
+* Size
+  * type (tiny, middle, large)
 
 ## Authentication
 
