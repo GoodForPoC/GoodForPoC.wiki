@@ -7,7 +7,7 @@ The API that the client service will be communicating with will be done in Ruby 
 
 #### Modeling
 
-The data for GoodForPoc can be represented as follows:
+The data for GoodForPoc can be represented as follows. [See it as a chart on Sketchboard](https://sketchboard.me/VAFHP1lgrOJW#/).
 
 ##### Industry
 
